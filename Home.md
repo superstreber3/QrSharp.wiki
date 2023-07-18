@@ -1,7 +1,7 @@
 # What is QrSharp
 QrSharp is a .NET library, completely written in C#, based on the [QRCoder](https://github.com/codebude/QRCoder) by [Raffael Herrmann](https://github.com/codebude) which enables you to generate QR Codes as defined by ISO/IEC 18004. The main target of the QrSharp library is to deliver a small and easy to use solution. (Like QR Code generators which are relying on online services which makes them vulnerable/slow in some cases.)
 
-Although simplicity is one of the main goals, QrSharp is really flexible - in both "output formats" as well as in "payload types". Payload types? Yes, QrSharp brings its own "payload generator", which helps you to create a big list of different payload types to generate special QR codes like "WiFi QR Codes", "Girocodes", "SwissQRCodes" and many more
+Although simplicity is one of the main goals, QrSharp is really flexible - in both "output formats" as well as in "payload types". Payload types? Yes, QrSharp brings its own "payload generator", which helps you to create a big list of different payload types to generate special QR codes like `WiFi QR Codes`, `Girocodes`, `SwissQRCodes` and many more
 ## How to use QrSharp
 
 # What can and can't QrSharp do for you?
